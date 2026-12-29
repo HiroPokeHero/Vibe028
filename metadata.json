@@ -1,0 +1,6 @@
+{
+  "name": "ラグビー クラブマスター",
+  "description": "選手スカウト・育成、戦術設定、スタジアム施設拡張を行い世界一を目指すラグビーシミュレーションゲーム",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,243 @@
+{
+  "gameTitle": "ラグビー クラブマスター",
+  "version": "1.0.0",
+  "initialFunds": 50000000,
+  "initialFans": 1200,
+  "positions": [
+    { "id": 1, "code": "PR1", "name": "ルースヘッドプロップ", "category": "FW", "short": "PR", "role": "スクラム最前線左、強靭なパワーで相手を押す" },
+    { "id": 2, "code": "HO", "name": "フッカー", "category": "FW", "short": "HO", "role": "スクラム中央、ラインアウトのスローイング担当" },
+    { "id": 3, "code": "PR2", "name": "タイトヘッドプロップ", "category": "FW", "short": "PR", "role": "スクラム最前線右、最大の重圧を支える柱" },
+    { "id": 4, "code": "LO1", "name": "左ロック", "category": "FW", "short": "LO", "role": "空中戦の要、長身とパワーでボール奪取" },
+    { "id": 5, "code": "LO2", "name": "右ロック", "category": "FW", "short": "LO", "role": "FWのエンジン、密集戦を押し込む巨漢" },
+    { "id": 6, "code": "FL1", "name": "ブラインドサイドフランカー", "category": "FW", "short": "FL", "role": "密集戦への突進と鉄壁タックル" },
+    { "id": 7, "code": "FL2", "name": "オープンサイドフランカー", "category": "FW", "short": "FL", "role": "抜群の機動力でジャッカル連発" },
+    { "id": 8, "code": "No8", "name": "ナンバーエイト", "category": "FW", "short": "No8", "role": "FWのリーダー、スクラムからのサイドアタック" },
+    { "id": 9, "code": "SH", "name": "スクラムハーフ", "category": "BK", "short": "SH", "role": "FWとBKの司令塔、素早い球出しとパスワーク" },
+    { "id": 10, "code": "SO", "name": "スタンドオフ (SO/FH)", "category": "BK", "short": "SO", "role": "チームの司令塔、キックとゲームメイクで支配" },
+    { "id": 11, "code": "WTB1", "name": "左ウィング", "category": "BK", "short": "WTB", "role": "決定力抜群の快速フィニッシャー" },
+    { "id": 12, "code": "CTB1", "name": "インサイドセンター", "category": "BK", "short": "CTB", "role": "突破力と守備の要、ディフェンスラインを破壊" },
+    { "id": 13, "code": "CTB2", "name": "アウトサイドセンター", "category": "BK", "short": "CTB", "role": "華麗なステップとラインブレイク" },
+    { "id": 14, "code": "WTB2", "name": "右ウィング", "category": "BK", "short": "WTB", "role": "高速カウンターとトライ量産" },
+    { "id": 15, "code": "FB", "name": "フルバック", "category": "BK", "short": "FB", "role": "最後尾の守護神、キック処理とカウンター攻撃" }
+  ],
+  "facilities": [
+    {
+      "id": "stadium",
+      "name": "ホームスタジアム",
+      "category": "経営",
+      "description": "観客動員数と入場料収入を飛躍的に増加させます",
+      "levels": [
+        { "level": 1, "capacity": 2500, "ticketPrice": 1500, "cost": 0, "label": "市民グラウンド (木製スタンド)" },
+        { "level": 2, "capacity": 6000, "ticketPrice": 2000, "cost": 30000000, "label": "地域スタジアム (照明完備)" },
+        { "level": 3, "capacity": 15000, "ticketPrice": 2500, "cost": 80000000, "label": "県立総合ラグビー場 (大型ビジョン)" },
+        { "level": 4, "capacity": 30000, "ticketPrice": 3500, "cost": 200000000, "label": "国際基準スタジアム (屋根付きスタンド)" },
+        { "level": 5, "capacity": 65000, "ticketPrice": 5000, "cost": 500000000, "label": "世界最高峰 聖地メガアリーナ" }
+      ]
+    },
+    {
+      "id": "training",
+      "name": "天然芝トレーニンググラウンド",
+      "category": "育成",
+      "description": "日々の練習によるステータス成長率が向上します",
+      "levels": [
+        { "level": 1, "expBonus": 1.0, "cost": 0, "label": "土の第2グラウンド" },
+        { "level": 2, "expBonus": 1.25, "cost": 20000000, "label": "ハイブリッド人工芝グラウンド" },
+        { "level": 3, "expBonus": 1.5, "cost": 60000000, "label": "最高級天然芝コート 2面" },
+        { "level": 4, "expBonus": 1.85, "cost": 150000000, "label": "空調付き全天候ドーム練習場" },
+        { "level": 5, "expBonus": 2.3, "cost": 350000000, "label": "超高機能ハイパフォーマンスセンター" }
+      ]
+    },
+    {
+      "id": "gym",
+      "name": "筋力・コンディショニングジム",
+      "category": "育成",
+      "description": "パワー・スピードの向上上限と怪我耐性を高めます",
+      "levels": [
+        { "level": 1, "powerBonus": 1.0, "cost": 0, "label": "簡易ウェイトルーム" },
+        { "level": 2, "powerBonus": 1.2, "cost": 15000000, "label": "本格フリーウェイトエリア" },
+        { "level": 3, "powerBonus": 1.45, "cost": 50000000, "label": "最新油圧マシン＆スプリント走路" },
+        { "level": 4, "powerBonus": 1.7, "cost": 120000000, "label": "高地低酸素トレーニング室完備" },
+        { "level": 5, "powerBonus": 2.1, "cost": 280000000, "label": "バイオメカニクス科学解析ジム" }
+      ]
+    },
+    {
+      "id": "medical",
+      "name": "メディカル＆リカバリー施設",
+      "category": "健康",
+      "description": "試合や練習後の疲労回復速度を高め、怪我の発生を抑えます",
+      "levels": [
+        { "level": 1, "recoveryRate": 1.0, "injuryResist": 0, "cost": 0, "label": "救急薬品救護所" },
+        { "level": 2, "recoveryRate": 1.3, "injuryResist": 10, "cost": 18000000, "label": "専属トレーナー治療室" },
+        { "level": 3, "recoveryRate": 1.6, "injuryResist": 25, "cost": 55000000, "label": "アイスバス＆炭酸泉リカバリー" },
+        { "level": 4, "recoveryRate": 2.0, "injuryResist": 40, "cost": 130000000, "label": "高気圧酸素カプセル＆理学療法棟" },
+        { "level": 5, "recoveryRate": 2.5, "injuryResist": 60, "cost": 300000000, "label": "最先端スポーツ医学研究所" }
+      ]
+    },
+    {
+      "id": "clubhouse",
+      "name": "クラブハウス＆オフィシャルショップ",
+      "category": "経営",
+      "description": "グッズ販売収益と新規ファン獲得数を毎月増加させます",
+      "levels": [
+        { "level": 1, "merchBonus": 1.0, "fanBonus": 10, "cost": 0, "label": "プレハブ部室＆テント物販" },
+        { "level": 2, "merchBonus": 1.4, "fanBonus": 30, "cost": 12000000, "label": "プレハブショップ＆サロン" },
+        { "level": 3, "merchBonus": 2.0, "fanBonus": 80, "cost": 40000000, "label": "2階建てクラブハウス＆カフェ" },
+        { "level": 4, "merchBonus": 3.0, "fanBonus": 200, "cost": 100000000, "label": "ファンミュージアム＆フラッグシップ店" },
+        { "level": 5, "merchBonus": 4.5, "fanBonus": 500, "cost": 250000000, "label": "グローバルファンエンタメパーク" }
+      ]
+    },
+    {
+      "id": "scouting",
+      "name": "スカウティング・ネットワーク",
+      "category": "スカウト",
+      "description": "優秀な選手や世界トップクラスの外国人選手を発掘できます",
+      "levels": [
+        { "level": 1, "scoutQuality": 1, "cost": 0, "label": "地元高校・大学の視察" },
+        { "level": 2, "scoutQuality": 2, "cost": 25000000, "label": "全国有望選手データ網" },
+        { "level": 3, "scoutQuality": 3, "cost": 70000000, "label": "南半球・欧州パイプライン" },
+        { "level": 4, "scoutQuality": 4, "cost": 160000000, "label": "世界代表候補スカウト網" },
+        { "level": 5, "scoutQuality": 5, "cost": 400000000, "label": "グローバル特級スカウティング機関" }
+      ]
+    }
+  ],
+  "trainingPrograms": [
+    {
+      "id": "weights",
+      "name": "コンタクト＆ウェイトトレ",
+      "focus": "Power",
+      "cost": 100000,
+      "staminaCost": 22,
+      "statsEffect": { "power": 4, "tackle": 3, "stamina": 1 },
+      "description": "タックルバッグ衝突とバーベルで当たり負けしない肉体を鍛える"
+    },
+    {
+      "id": "sprint",
+      "name": "スプリント＆アジリティ",
+      "focus": "Speed",
+      "cost": 100000,
+      "staminaCost": 20,
+      "statsEffect": { "speed": 4, "stamina": 2, "handling": 1 },
+      "description": "ステップワークとトップスピード強化でディフェンスを抜き去る"
+    },
+    {
+      "id": "skills",
+      "name": "パス＆オフロード連携",
+      "focus": "Skill",
+      "cost": 150000,
+      "staminaCost": 18,
+      "statsEffect": { "handling": 4, "rugbyIq": 3, "speed": 1 },
+      "description": "密集からの素早い球出しと立って繋ぐオフロードパスの反復"
+    },
+    {
+      "id": "kick",
+      "name": "キック＆エリアマネジメント",
+      "focus": "Kick",
+      "cost": 120000,
+      "staminaCost": 15,
+      "statsEffect": { "kick": 5, "rugbyIq": 2 },
+      "description": "ロングキック、ハイパント、ゴールキックの精度を磨き陣地を奪う"
+    },
+    {
+      "id": "setpiece",
+      "name": "スクラム＆ラインアウト特訓",
+      "focus": "FW",
+      "cost": 200000,
+      "staminaCost": 25,
+      "statsEffect": { "power": 3, "tackle": 3, "rugbyIq": 2 },
+      "description": "FW8人の結束を極限まで高め、セットピースで相手を圧倒する"
+    },
+    {
+      "id": "iq",
+      "name": "戦術ミーティング＆分析",
+      "focus": "IQ",
+      "cost": 80000,
+      "staminaCost": 8,
+      "statsEffect": { "rugbyIq": 5, "mental": 3 },
+      "description": "対戦相手の分析とゲーム理解度を高め、判断ミスを激減させる"
+    },
+    {
+      "id": "rest",
+      "name": "アクティブリカバリー＆温泉休養",
+      "focus": "Recovery",
+      "cost": 50000,
+      "staminaCost": -40,
+      "statsEffect": { "mental": 2 },
+      "description": "疲労を大幅に回復し、モチベーションとコンディションを整える"
+    }
+  ],
+  "tactics": {
+    "attackStyles": [
+      { "id": "fw_power", "name": "FW近場突進 (ピック＆ゴー)", "desc": "FWの力強い近場アタックで泥臭く前進しラックを支配する", "bonusFW": 1.2, "bonusBK": 0.9, "tempo": "スロー・堅実" },
+      { "id": "backs_wide", "name": "展開ラグビー (ワイドオープン)", "desc": "素早いパスで両翼へ展開し、スピードスターの快足でトライを奪う", "bonusFW": 0.9, "bonusBK": 1.25, "tempo": "ハイテンポ" },
+      { "id": "kick_chase", "name": "キック＆チェイス (領地奪取)", "desc": "長距離キックで敵陣深くに押し込み、プレッシャーでミスを誘う", "bonusFW": 1.0, "bonusBK": 1.0, "bonusKick": 1.3, "tempo": "エリア重視" },
+      { "id": "counter", "name": "超速カウンターアタック", "desc": "相手のミスやキックを拾って一瞬の隙から独走トライを狙う", "bonusFW": 0.85, "bonusBK": 1.3, "bonusTackle": 1.1, "tempo": "電光石火" }
+    ],
+    "defenseStyles": [
+      { "id": "blitz", "name": "ブリッツディフェンス (猛烈プレッシャー)", "desc": "ラインを一気に押し上げて相手のパスを寸断。インターセプト率UP", "risk": "裏のスペースに注意", "tackleBonus": 1.25 },
+      { "id": "drift", "name": "ドリフトディフェンス (外へ追い込み)", "desc": "外へスライドしながら守りタッチライン際で仕留める安定重視策", "risk": "中央突破に注意", "tackleBonus": 1.1 },
+      { "id": "jackal", "name": "ジャッカル重視 (ボール強奪)", "desc": "タックル成立後の密集で素早く手を突っ込みペナルティを奪う", "risk": "反則リスク若干あり", "jackalBonus": 1.35 }
+    ],
+    "setPieceFocus": [
+      { "id": "scrum_dominate", "name": "スクラム制圧型", "desc": "相手スクラムを押し崩してコラプシングを誘発し主導権を握る" },
+      { "id": "lineout_maul", "name": "ラインアウトモール押し込み", "desc": "空中戦を制してそのままモールを結束しゴールラインへなだれ込む" },
+      { "id": "quick_tap", "name": "クイック球出し重視", "desc": "セットピースからワンテンポ早くBKへ配球し守備の乱れを突く" }
+    ]
+  },
+  "tournaments": [
+    {
+      "id": "district",
+      "name": "地域ディビジョン3",
+      "level": 1,
+      "rewardFunds": 15000000,
+      "rewardFans": 500,
+      "description": "地域リーグを制覇し、全国への挑戦権を獲得せよ",
+      "teams": [
+        { "name": "ベイカーズRFC", "power": 45, "color": "#2563eb" },
+        { "name": "コーストフェニックス", "power": 52, "color": "#0d9488" },
+        { "name": "フォレストブルズ", "power": 58, "color": "#16a34a" }
+      ]
+    },
+    {
+      "id": "national_challenge",
+      "name": "全国トップチャレンジ",
+      "level": 2,
+      "rewardFunds": 40000000,
+      "rewardFans": 1500,
+      "description": "全国の強豪実業団と大学選抜が激突する激闘リーグ",
+      "teams": [
+        { "name": "アイアンワーカーズ", "power": 68, "color": "#475569" },
+        { "name": "サザンイーグルス", "power": 72, "color": "#ea580c" },
+        { "name": "メトロタイタンズ", "power": 76, "color": "#7c3aed" },
+        { "name": "ブレイブウルフ", "power": 80, "color": "#dc2626" }
+      ]
+    },
+    {
+      "id": "premier_league",
+      "name": "国内プレミアリーグ",
+      "level": 3,
+      "rewardFunds": 100000000,
+      "rewardFans": 4000,
+      "description": "日本最高峰のプロリーグ。日本代表選手たちが集結",
+      "teams": [
+        { "name": "サンシャインナイツ", "power": 86, "color": "#ca8a04" },
+        { "name": "レッドハリケーンズ", "power": 90, "color": "#e11d48" },
+        { "name": "ブラックパンサーズ", "power": 93, "color": "#334155" },
+        { "name": "ブレイブブロッサム選抜", "power": 96, "color": "#be123c" }
+      ]
+    },
+    {
+      "id": "world_club_cup",
+      "name": "ワールドクラブチャンピオンシップ",
+      "level": 4,
+      "rewardFunds": 300000000,
+      "rewardFans": 12000,
+      "description": "世界最強を決める頂上決戦。世界の超名門クラブに挑む！",
+      "teams": [
+        { "name": "レンスター・スターズ (アイルランド)", "power": 102, "color": "#1d4ed8" },
+        { "name": "スタッド・トゥールーズ (フランス)", "power": 106, "color": "#991b1b" },
+        { "name": "クルセイダーズ (NZ)", "power": 110, "color": "#b91c1c" },
+        { "name": "ストーマーズ (南アフリカ)", "power": 115, "color": "#0369a1" }
+      ]
+    }
+  ]
+}

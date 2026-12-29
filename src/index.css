@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Custom stylish light-blue scrollbars & theme utilities */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(8, 16, 29, 0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(56, 189, 248, 0.25);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.5);
+}
+
+@layer utilities {
+  .text-glow-sky {
+    text-shadow: 0 0 16px rgba(56, 189, 248, 0.5);
+  }
+  .box-glow-sky {
+    box-shadow: 0 0 24px -4px rgba(56, 189, 248, 0.2);
+  }
+}
